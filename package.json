@@ -22,14 +22,14 @@
 		"publish": "npm run script -- publish"
 	},
 	"dependencies": {
-		"@riao/authn-sso": "^3.0.0",
-		"@riao/dbal": "^3.8.0",
-		"@riao/iam": "^5.0.2"
+		"@riao/authn-sso": "^4.0.0",
+		"@riao/dbal": "^4.0.0",
+		"@riao/iam": "^6.0.0"
 	},
 	"devDependencies": {
 		"@istanbuljs/nyc-config-typescript": "^1.0.2",
-		"@riao/cli": "^3.0.1",
-		"@riao/postgres": "^3.5.0",
+		"@riao/cli": "^4.0.1",
+		"@riao/postgres": "^4.0.0",
 		"@types/express": "^5.0.6",
 		"@types/express-session": "^1.18.2",
 		"@types/jasmine": "^5.1.4",
